@@ -4,58 +4,64 @@ title: Privacy Policy
 include_in_header: false
 ---
 
-**Last updated**  
-April 10 2025
+**Last updated**
+March 15 2026
 
 # Privacy Policy
-Thank you for using Moody! Your privacy is important to us. This Privacy Policy explains how we collect, use, and protect your information when you use our app.
+Thank you for using CoreNotes! Your privacy is important to us. This Privacy Policy explains how we collect, use, and protect your information when you use our app.
 
 <br>
 
 ## 1. Information We Collect
-Moody is designed to help you track your moods and emotions privately and securely. We may collect the following types of information:
+CoreNotes is designed to help you extract structured study materials from textbook pages. We may collect the following types of information:
 
-- Mood Entries: Moods, tags, notes, and other data you voluntarily enter into the app.
+- Scanned Content: Text extracted from images you capture or upload within the app.
+- Account Data: Email address and authentication details when you create an account.
 - Usage Data: Anonymous data such as session length, app crashes, or feature usage, to improve performance and user experience.
-We do not collect any personally identifiable information unless explicitly stated (e.g., if you create an account in future versions).
 
 <br>
 
 ## 2. How We Use Your Information
 We use the information you provide to:
 
-- Help you log and track your moods.
-- Generate insights and mood trends.
+- Extract and analyze text from textbook images using OCR and AI.
+- Generate structured notes, flashcards, and quizzes from your scanned content.
+- Sync your study materials across devices via cloud storage.
 - Improve app performance and user experience.
-Your data is stored locally on your device unless you enable cloud backup or synchronization features (if applicable).
 
+Your scanned content is processed via third-party AI services (OpenAI) to generate study materials. Data is stored securely using Supabase cloud infrastructure.
 
 <br>
 
 ## 3. Third-Party Services
-Moody may use trusted third-party tools for analytics or crash reporting. These services may collect limited technical data, such as device type or operating system version, but no personal mood data is shared.
+CoreNotes uses the following third-party services:
 
-We may update this section if new services are added in future versions.
+- **Google ML Kit** for on-device OCR text extraction.
+- **OpenAI API** for AI-powered content analysis and study material generation.
+- **Supabase** for cloud storage and authentication.
+- **Superwall** for subscription management.
+
+These services may collect limited technical data. Scanned text is sent to OpenAI for processing but is not used to train their models.
 
 <br>
 
 ## 4. Data Security
-We take data security seriously. All data is stored securely on your device or, if cloud sync is enabled, securely transmitted using industry-standard encryption.
+We take data security seriously. All data is transmitted using industry-standard encryption and stored securely in the cloud.
 
-You are responsible for protecting your device and any backups you make.
+You are responsible for protecting your device and account credentials.
 
 <br>
 
 ## 5. Your Rights
 You have full control over your data. You can:
 
-- View or edit your mood entries.
-- Delete your data at any time.
+- View or delete your scanned content and generated study materials.
+- Delete your account and all associated data at any time.
 - Uninstall the app to remove all local data.
 
 ## 6. Changes to This Policy
-We may update this Privacy Policy from time to time. We’ll notify you of any major changes through the app or app store listing.
+We may update this Privacy Policy from time to time. We'll notify you of any major changes through the app or app store listing.
 
 ## 7. Contact Us
 If you have any questions about this Privacy Policy, feel free to contact us at:
-📧 [admin@summerapps.com]
+egamovhamid@gmail.com

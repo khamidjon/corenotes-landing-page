@@ -38,37 +38,37 @@ mastodon_link                             :
 # Feature List                            Edit, add or remove features to be presented.
 features                                  :
 
-  - title                                 : Daily Mood Tracking
-    description                           : Easily log your mood throughout the day with our intuitive interface.
-    fontawesome_icon_name                 : smile
-    
-  - title                                 : Mood Analytics
-    description                           : Get insights into your emotional patterns with beautiful charts and statistics.
-    fontawesome_icon_name                 : chart-line
+  - title                                 : Scan Textbook Pages
+    description                           : Snap a photo of any textbook page or pick from your gallery — OCR reads the text instantly.
+    fontawesome_icon_name                 : camera
 
-  - title                                 : Personalized Insights
-    description                           : Receive tailored recommendations based on your mood patterns and triggers.
-    fontawesome_icon_name                 : lightbulb
+  - title                                 : AI-Powered Notes
+    description                           : AI extracts structured notes with main points, definitions, and key properties from your textbook content.
+    fontawesome_icon_name                 : brain
 
-  - title                                 : Mood Journal
-    description                           : Add notes and track what influences your mood with our built-in journal feature.
-    fontawesome_icon_name                 : book
+  - title                                 : Auto Flashcards
+    description                           : Automatically generate flashcards for active recall study sessions — no manual work needed.
+    fontawesome_icon_name                 : clone
 
-  - title                                 : Privacy Focused
-    description                           : Your mood data stays private and secure on your device.
-    fontawesome_icon_name                 : shield-alt
+  - title                                 : Quizzes & Tests
+    description                           : Get multiple-choice and short-answer quizzes generated from your scanned content to test your knowledge.
+    fontawesome_icon_name                 : question-circle
 
-  - title                                 : Beautiful Design
-    description                           : Clean, modern interface that makes mood tracking a pleasure.
-    fontawesome_icon_name                 : paint-brush
+  - title                                 : Multiple Subjects
+    description                           : Supports Computer Science, Medicine, Law, Business, and many more academic disciplines.
+    fontawesome_icon_name                 : graduation-cap
 
-  - title                                 : Reminders
-    description                           : Never forget to track your mood with customizable reminders.
-    fontawesome_icon_name                 : bell
+  - title                                 : Cloud Sync
+    description                           : Your notes, flashcards, and quizzes sync across all your devices seamlessly.
+    fontawesome_icon_name                 : cloud
 
-  - title                                 : Export Data
-    description                           : Export your mood data for personal analysis or sharing with healthcare providers.
-    fontawesome_icon_name                 : download
+  - title                                 : Free & Pro Plans
+    description                           : Get started free with 5 daily scans, or upgrade to Pro for unlimited scans and higher-quality AI.
+    fontawesome_icon_name                 : star
+
+  - title                                 : Cross-Platform
+    description                           : Available on both iOS and Android so you can study anywhere, on any device.
+    fontawesome_icon_name                 : mobile-alt
 
 
 

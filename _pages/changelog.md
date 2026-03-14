@@ -9,14 +9,15 @@ include_in_header: true
 <br>
 
 # **1.0.0**
-This is the first release of the app, which offers these features:
+This is the first release of CoreNotes, which offers these features:
 
-- Track your mood in seconds with intuitive options and emojis
-- Add notes to your feelings—what caused them, how you handled them, and more
-- Visualize your emotional journey with clean graphs and trends
-- Stay consistent with gentle reminders to check in
-- Use the app in several languages, which can be found in settings
-- Personalize by changing avatar and setting your name
+- Scan textbook pages with your camera or pick from gallery
+- AI-powered extraction of structured notes with main points, definitions, and key properties
+- Auto-generated flashcards for active recall study sessions
+- Multiple-choice and short-answer quizzes from scanned content
+- Support for multiple academic subjects (Computer Science, Medicine, Law, Business, and more)
+- Cloud sync across all your devices
+- Free tier with 5 daily scans and Pro plan with unlimited scans
 
 <br>
 
